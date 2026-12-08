@@ -1,0 +1,13 @@
+concept_id,name,concept_text,text_file,image_file,intended_message,known_result
+C1,Close to Home,"HEADLINE: Expert care, closer than you think.
+BODY: Halderin Health has clinics in 14 communities across the region, so you can see a specialist without the long drive.
+CTA: Find a location near you.",,,"Halderin Health has specialist care at locations near where you live.",
+C2,Your Whole Family,"HEADLINE: One team for every member of your family.
+BODY: Pediatrics, primary care and specialists who share one record and talk to each other. At Halderin Health your family's care is connected, so you spend less time on the phone.
+CTA: Schedule online today.",,,"Halderin Health coordinates care across your whole family so it's less work for you.",
+C3,Where Medicine Is Going,"HEADLINE: Tomorrow's medicine, in your neighborhood.
+BODY: As an academic medical center, Halderin Health doctors also research new treatments, and what they learn shapes the care you get today.
+CTA: Learn about our research.",,,"Halderin Health doctors' research shapes the care patients receive.",
+C4,Excellence (deliberately generic),"HEADLINE: Excellence. Compassion. Innovation.
+BODY: At Halderin Health, we are committed to delivering exceptional care to every patient, every day.
+CTA: Visit halderinhealth.example.",,,"Halderin Health provides high-quality, caring medical care.",

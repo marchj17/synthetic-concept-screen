@@ -1,0 +1,11 @@
+# Results and local environments
+results/
+!examples/**/results/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Never commit secrets
+.env
+*.key

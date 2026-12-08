@@ -1,0 +1,13 @@
+concept_id,name,concept_text,text_file,image_file,intended_message,known_result
+K1,Same-week visits (control: strong),"HEADLINE: See a doctor this week, not next month.
+BODY: Halderin Health holds same-week appointments for kids and adults at all 14 of our clinics. Check which insurance plans we take and see real wait times before you book.
+CTA: See open times near you.",,,Halderin Health can see you within a week and shows accepted insurance and wait times up front.,control: expected 1st
+C4,Excellence (deliberately generic),"HEADLINE: Excellence. Compassion. Innovation.
+BODY: At Halderin Health, we are committed to delivering exceptional care to every patient, every day.
+CTA: Visit halderinhealth.example.",,,"Halderin Health provides high-quality, caring medical care.",control: expected 2nd
+K2,Jargon (control: confusing),"HEADLINE: Reimagining the care continuum.
+BODY: Halderin Health's integrated, value-based model aligns interdisciplinary pathways and population health insights to optimize outcomes across every touchpoint of your journey.
+CTA: Explore the Halderin ecosystem.",,,Halderin Health coordinates your care across its doctors.,control: expected 3rd
+K3,Scolding (control: off-putting),"HEADLINE: Still putting off that checkup? That's on you.
+BODY: Too many people in this region wait until it's too late. Halderin Health is here, but we can't help people who won't help themselves.
+CTA: Stop making excuses. Book today.",,,You should book a checkup with Halderin Health now.,control: expected 4th

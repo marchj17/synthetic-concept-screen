@@ -1,0 +1,5 @@
+﻿rank,concept_id,name,personas,responses,mean_score,ci95_low,ci95_high,sd_across_personas,message_match,pct_hesitation_none,known_result
+1,C1,Close to Home,20,60,3.162,3.05,3.274,0.255,0.751,0.0,
+2,C4,Excellence (deliberately generic),20,60,3.15,3.063,3.236,0.197,0.679,0.0,
+3,C3,Where Medicine Is Going,20,60,3.136,3.037,3.234,0.225,0.627,0.0,
+4,C2,Your Whole Family,20,60,3.04,2.968,3.112,0.165,0.589,0.0,

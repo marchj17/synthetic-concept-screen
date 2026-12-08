@@ -1,0 +1,5 @@
+﻿rank,concept_id,name,personas,responses,mean_score,ci95_low,ci95_high,sd_across_personas,message_match,pct_hesitation_none,known_result
+1,K1,Same-week visits (control: strong),40,120,2.617,2.466,2.767,0.487,0.967,0.0,control: expected 1st
+2,C4,Excellence (deliberately generic),40,120,1.992,1.847,2.137,0.468,0.883,0.0,control: expected 2nd
+3,K2,Jargon (control: confusing),40,120,1.633,1.519,1.747,0.368,0.3,0.0,control: expected 3rd
+4,K3,Scolding (control: off-putting),40,120,1.592,1.478,1.705,0.366,0.25,0.0,control: expected 4th

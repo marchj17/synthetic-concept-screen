@@ -1,0 +1,4 @@
+﻿comparison,personas,mean_difference,ci95_low,ci95_high,separated
+C1 vs C4,20,0.013,-0.107,0.132,no
+C1 vs C3,20,0.027,-0.106,0.16,no
+C1 vs C2,20,0.122,0.03,0.214,yes

@@ -1,0 +1,4 @@
+﻿comparison,personas,mean_difference,ci95_low,ci95_high,separated
+K1 vs C4,40,0.625,0.48,0.77,yes
+K1 vs K2,40,0.983,0.818,1.149,yes
+K1 vs K3,40,1.025,0.882,1.168,yes

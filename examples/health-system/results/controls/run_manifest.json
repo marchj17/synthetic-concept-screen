@@ -1,0 +1,47 @@
+{
+  "fingerprint": "cdf7576d6b9a",
+  "mock": false,
+  "created": "2026-12-01T18:45:38.631143",
+  "config": {
+    "model": "claude-sonnet-5-5",
+    "effort": "low",
+    "max_tokens": 3000,
+    "runs_per_pair": 3,
+    "max_workers": 4,
+    "scorer": "judge",
+    "embedding_model": "BAAI/bge-base-en-v1.5",
+    "ssr_temperature": 1.0,
+    "brand_name": "Halderin Health",
+    "blind_brand": false,
+    "blind_brand_replacement": "a regional health system",
+    "concept_intro": "Imagine you come across the following advertisement while going about your day.",
+    "question": "After seeing this, how likely would you be to choose this health system the next time you or someone in your family needs care?",
+    "anchor_sets": [
+      [
+        "I would definitely not choose them for my care.",
+        "I probably wouldn't choose them for my care.",
+        "I'm not sure whether I'd choose them; it could go either way.",
+        "I would probably choose them for my care.",
+        "I would definitely choose them for my care."
+      ],
+      [
+        "This doesn't make me want to go there at all; if anything it puts me off.",
+        "It doesn't really move me toward going there.",
+        "It doesn't change much for me one way or the other.",
+        "It makes me more open to going there.",
+        "This makes me want to go there for my care."
+      ],
+      [
+        "No chance I'd pick this place.",
+        "It's unlikely I'd pick this place.",
+        "Maybe I'd pick this place, maybe not.",
+        "I'd lean toward picking this place.",
+        "I'd pick this place without hesitation."
+      ]
+    ],
+    "price_per_million_input_tokens": 2,
+    "price_per_million_output_tokens": 10
+  },
+  "personas_file": "examples/health-system/personas.csv",
+  "concepts_file": "examples/health-system/concepts-controls.csv"
+}
