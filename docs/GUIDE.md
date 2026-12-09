@@ -108,6 +108,6 @@ This model does not accept a non-default `temperature`. Variation between runs c
 | `STOPPED: BadRequestError` | Usually an oversized image or an unsupported `effort` value. Check the details line. |
 | Many `RateLimitError` lines in `errors.jsonl` | Lower `max_workers` and rerun. |
 | `sentence-transformers` won't install or download | Only the `ssr` scorer needs it. The default judge scorer works with `pip install -r requirements-minimal.txt`. |
-| `ssr` on an Intel Mac: PyTorch won't install | PyTorch's last Intel-Mac build (2.2.2) needs Python 3.12 or older. In a 3.12 environment: `pip install "torch==2.2.2" "numpy<2" "transformers<5" -r requirements.txt` |
+| `ssr` on an Intel Mac: PyTorch won't install | PyTorch's last Intel-Mac build (2.2.2) needs Python 3.12 or older. In a 3.12 environment: `pip install -r requirements-intel-mac.txt` |
 | `config.json is not valid JSON (line X…)` | Look for a missing or extra comma, or curly quotes. |
 | Reactions all sound alike | Write more specific personas, add skeptics, and try `blind_brand`. |

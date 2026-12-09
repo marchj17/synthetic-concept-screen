@@ -612,7 +612,14 @@ def cmd_run(args):
                 key = f"{p['persona_id']}|{c['concept_id']}|{run}"
                 if key not in done:
                     jobs.append((key, run, p, c))
-    random.Random(42).shuffle(jobs)  # spread work so a partial run still covers everything
+    random.Random(42).shuffle(jobs)
+    # Then take one job per concept in turn, so a --limit pilot covers every concept.
+    count, ranked = {}, []
+    for job in jobs:
+        cid = job[3]["concept_id"]
+        count[cid] = count.get(cid, 0) + 1
+        ranked.append((count[cid], job))
+    jobs = [job for _, job in sorted(ranked, key=lambda x: x[0])]
     total = len(personas) * len(concepts) * cfg["runs_per_pair"]
     if args.limit:
         jobs = jobs[:args.limit]

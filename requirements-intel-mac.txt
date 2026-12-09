@@ -1,0 +1,6 @@
+# Optional SSR scorer on an Intel Mac. PyTorch's last Intel-Mac build is 2.2.2, which needs
+# Python 3.12 or older, numpy below 2 and transformers below 5.
+-r requirements.txt
+torch==2.2.2
+numpy<2
+transformers<5

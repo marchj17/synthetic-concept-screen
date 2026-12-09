@@ -165,6 +165,12 @@ def test_mock_pipeline_end_to_end_and_resume(tmp_path):
     assert "Mock data" in page and "<svg" in page
 
 
+def test_pilot_covers_every_concept(tmp_path):
+    out = tmp_path / "res"
+    assert run_cli("run", "--out", str(out), "--mock", "--limit", "4", cwd=ROOT).returncode == 0
+    assert {r["concept_id"] for r in ct.load_jsonl(out / "responses.jsonl")} == {"C1", "C2", "C3", "C4"}
+
+
 def test_changed_inputs_refused_in_same_folder(tmp_path):
     out = tmp_path / "res"
     assert run_cli("run", "--out", str(out), "--mock", "--limit", "2", cwd=ROOT).returncode == 0
