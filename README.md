@@ -12,6 +12,8 @@ The example in this repo uses **Halderin Health**, a fictional regional health s
 
 ![Example report: 40 personas, 4 concepts](docs/report.png)
 
+Open the full reports in your browser: the [40-persona screen](https://marchj17.github.io/synthetic-concept-screen/examples/health-system/results/v2/report.html), the [planted-concept check](https://marchj17.github.io/synthetic-concept-screen/examples/health-system/results/controls/report.html), and the first 20-persona run scored with the [original scorer](https://marchj17.github.io/synthetic-concept-screen/examples/health-system/results/v1-ssr/report.html) and with the [judge](https://marchj17.github.io/synthetic-concept-screen/examples/health-system/results/v1-judge/report.html).
+
 ---
 
 ## The problem
